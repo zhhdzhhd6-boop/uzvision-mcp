@@ -136,7 +136,7 @@ async def export_manifest(project_id: str) -> dict:
 
 
 def main() -> None:
-    mcp.run()
+    mcp.run(transport="streamable-http")
 
 
 if __name__ == "__main__":
